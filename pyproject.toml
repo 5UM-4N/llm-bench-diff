@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llm-bench-diff"
+version = "0.1.0"
+description = "Lightweight Python CLI + HTML report generator for side-by-side LLM prompt benchmarking, JSON schema validation, latency, and token-cost scorecards."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = []
+
+[project.scripts]
+llm-bench-diff = "llm_bench_diff.cli:main"
